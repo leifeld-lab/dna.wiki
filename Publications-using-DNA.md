@@ -4,4 +4,4 @@ Fisher, Dana R., __Philip Leifeld__ and Yoko Iwaki (2013): Mapping the Ideologic
 
 Fisher, Dana R., Joseph Waggle and __Philip Leifeld__ (2013): Where does Political Polarization Come From? Locating Polarization Within the U.S. Climate Change Debate. [American Behavioral Scientist 57(1): 70-92](http://dx.doi.org/10.1177/0002764212463360).
 
-Leifeld, Philip and Sebastian Haunss (2012): Political Discourse Networks and the Conflict over Software Patents in Europe. [European Journal of Political Research 51(3): 382-409](http://dx.doi.org/10.1111/j.1475-6765.2011.02003.x).
+__Leifeld, Philip__ and Sebastian Haunss (2012): Political Discourse Networks and the Conflict over Software Patents in Europe. [European Journal of Political Research 51(3): 382-409](http://dx.doi.org/10.1111/j.1475-6765.2011.02003.x).
