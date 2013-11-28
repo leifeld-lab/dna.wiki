@@ -1,4 +1,3 @@
-
 ![Discourse Network Analyzer](http://www.philipleifeld.de/cms/upload/Bilder/dna32text.png)
 
 DNA is a Java-based software for qualitative category-based content analysis. It serves two purposes: coding statements of actors into categories, and converting these structured data into networks that are readable by UCINET, visone and other network-analytic software packages. The software can extract bipartite (affiliation) networks, co-occurrence networks of actors or concepts, and dynamic animations of these networks.
@@ -6,7 +5,11 @@ DNA is a Java-based software for qualitative category-based content analysis. It
 ### Annotating text documents
 The Discourse Network Analyzer follows a very simple logic: you insert text documents from any source (via copy & paste), then you go through the text and highlight statements of actors with your mouse.
 
-You encode each statement with four variables: 1. either the person or the organization (or both) who is making the statement, 2. the category the actor is referring to (this can be a solution concept, a causal perception or whatever your actors talk about), and 3. a dummy (yes/no) variable indicating the actor's agreement or disagreement with the aforementioned category.
+You encode each statement with four variables:
+
+1. either the person or the organization (or both) who is making the statement,
+2. the category the actor is referring to (this can be a solution concept, a causal perception or whatever your actors talk about), and
+3. a dummy (yes/no) variable indicating the actor's agreement or disagreement with the aforementioned category.
 
 There are many convenience functions to assist you in navigating through your actors' statements, filtering them, recoding them and querying them for actors' self-contradictions. All previous actors and categories are saved in a drop-down box in order to avoid typos.
 
@@ -30,7 +33,7 @@ Finally, several kinds of _dynamic_ networks can be exported, where the developm
 The Discourse Network Analyzer can be used within the statistical programming environment R. It is fairly easy to import networks directly from DNA into R as matrices. If you change some of your codes in your .dna file later on, you can just re-run your R script and don't have to work through all the network export options again. To use DNA with R, you can use the R package rDNA.
 Other features
 
-DNA is also able to export time series statistics of actors' statement frequencies per month or per year (see screenshot 3), and it has advanced search functions and keyword highlighting functions to facilitate the coding of statements in the text.
+DNA is also able to export time series statistics of actors' statement frequencies per month or per year (see [screenshot 3](https://github.com/leifeld/dna/wiki/Screenshots#the-time-series-export-window)), and it has advanced search functions and keyword highlighting functions to facilitate the coding of statements in the text.
 
 Moreover, DNA is based on UTF-8 Unicode character encoding and can thus be employed for text sources in any non-Western language.
 
