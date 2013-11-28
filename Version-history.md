@@ -1,13 +1,13 @@
-### 1.31 (2013-10-07)
+### [1.31](https://github.com/leifeld/dna/releases/tag/1.31) (2013-10-07)
 
 * New feature: New ``subtract`` option for the ``agreement`` field in the network export window. If ``subtract`` is selected, ``combined`` ties will be added to the network and ``conflict`` ties will be deduced from the network. The result is a signed, valued graph with negative values representing more conflict than agreement between actors and with positive values representing more agreement than conflict. In visone, for example, all negative ties can be selected and removed in the attribute manager. In rDNA, ``agreement = 'subtract'`` will activate the new option.
 
-### 1.30 (2012-09-23)
+### [1.30](https://github.com/leifeld/dna/releases/tag/1.30) (2012-09-23)
 
 * Bugfix: Regular expressions were not loaded when a .dna file was opened. Fixing [issue #37](https://github.com/leifeld/dna/issues/37).
 * Bugfix: In the statement list (both in the sidebar and in the exported .csv list), the text was shifted by a couple of words when specific escape sequences were present in the text. Fixing [issue #36](https://github.com/leifeld/dna/issues/36).
 
-### 1.29 (2011-10-16)
+### [1.29](https://github.com/leifeld/dna/releases/tag/1.29) (2011-10-16)
 
 * Bugfix: Running dna.network() and related rDNA methods multiple times is now possible. There was a memory/garbage collection problem. Fixing [issue #34](https://github.com/leifeld/dna/issues/34).
 * Bugfix: The include isolates option was broken, causing multiple problems in DNA (e.g. with graphML export) and rDNA ("index out of bounds" exception). Fixing [issue #32](https://github.com/leifeld/dna/issues/32) and [issue #33](https://github.com/leifeld/dna/issues/33).
