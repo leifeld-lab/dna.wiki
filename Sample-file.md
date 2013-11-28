@@ -1,6 +1,6 @@
 ### Download
 
-The following sample file is an excerpt from a dataset which was used by Fisher, Leifeld and others to analyze climate change discourses in the U.S. Congress (see publications below for details). The beginner's tutorial in the manual is based on this dataset. Please download the data if you plan to use the tutorial.
+The following sample file is an excerpt from a dataset which was used by Fisher, Leifeld and others to analyze climate change discourses in the U.S. Congress (see publications below for details). The [beginner's tutorial in the manual](https://github.com/leifeld/dna/wiki/Manual-for-the-Discourse-Network-Analyzer) is based on this dataset. Please download the data if you plan to use the [tutorial](https://github.com/leifeld/dna/wiki/Manual-for-the-Discourse-Network-Analyzer).
 
 __Download:__ [sample.dna](https://github.com/leifeld/dna/releases/download/1.31/sample.dna)
 
