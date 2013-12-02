@@ -1,6 +1,6 @@
-### DNA-help archive 2009--2013
+This archive contains all questions, answers and announcements posted on the DNA-help mailing list between 2009 and 2013. The mailing list was hosted on www.philipleifeld.de before moving the project to GitHub.
 
-<table border=3>
+<table>
   <tr><td>Archive</td>
     <td>View by:</td>
     <td>Downloadable version</td></tr>
