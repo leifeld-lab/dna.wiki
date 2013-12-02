@@ -1,0 +1,121 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML>
+ <HEAD>
+   <TITLE> [DNA-help] rDNA, DNA file read inquiry
+   </TITLE>
+   <LINK REL="Index" HREF="index.html" >
+   <LINK REL="made" HREF="mailto:dna-help%40philipleifeld.de?Subject=Re%3A%20%5BDNA-help%5D%20rDNA%2C%20DNA%20file%20read%20inquiry&In-Reply-To=%3C51D76FB6.30705%40uni-konstanz.de%3E">
+   <META NAME="robots" CONTENT="index,nofollow">
+   <style type="text/css">
+       pre {
+           white-space: pre-wrap;       /* css-2.1, curent FF, Opera, Safari */
+           }
+   </style>
+   <META http-equiv="Content-Type" content="text/html; charset=us-ascii">
+   <LINK REL="Previous"  HREF="000120.html">
+   <LINK REL="Next"  HREF="000122.html">
+ </HEAD>
+ <BODY BGCOLOR="#ffffff">
+   <H1>[DNA-help] rDNA, DNA file read inquiry</H1>
+    <B>Philip Leifeld</B> 
+    <A HREF="mailto:dna-help%40philipleifeld.de?Subject=Re%3A%20%5BDNA-help%5D%20rDNA%2C%20DNA%20file%20read%20inquiry&In-Reply-To=%3C51D76FB6.30705%40uni-konstanz.de%3E"
+       TITLE="[DNA-help] rDNA, DNA file read inquiry">philip.leifeld at uni-konstanz.de
+       </A><BR>
+    <I>Sat Jul  6 03:15:34 CEST 2013</I>
+    <P><UL>
+        <LI>Previous message: <A HREF="000120.html">[DNA-help] rDNA, DNA file read inquiry
+</A></li>
+        <LI>Next message: <A HREF="000122.html">[DNA-help] (no subject)
+</A></li>
+         <LI> <B>Messages sorted by:</B> 
+              <a href="date.html#121">[ date ]</a>
+              <a href="thread.html#121">[ thread ]</a>
+              <a href="subject.html#121">[ subject ]</a>
+              <a href="author.html#121">[ author ]</a>
+         </LI>
+       </UL>
+    <HR>  
+<!--beginarticle-->
+<PRE>Hi Ashley,
+
+You can hand over the file name directly to the dna function you want to 
+use. You don't need any read.dna function or anything similar.
+
+Example:
+
+Let's say the file 'mydata.dna' is in your working directory. Then the 
+following command can be used to extract network matrices from this file:
+
+mydata &lt;- dna.network(&quot;mydata.dna&quot;)
+
+Of course, before you do that, you have to initialize the connection 
+between R and DNA using dna.init(&quot;dna-1.30.jar&quot;) as in the tutorial. To 
+extract the attribute data from the file, you would need something like 
+this:
+
+myattributes &lt;- dna.attributes(&quot;mydata.dna&quot;)
+
+Please let me know if this solves your problem.
+
+Best regards,
+
+Philip
+
+
+Am 06.07.2013 01:51, schrieb Ashley Stinnett:
+&gt;<i> Greetings Dr. Leifeld,
+</I>&gt;<i> I'm a graduate student at the University of Arizona who is interested in
+</I>&gt;<i> language networks and have been exploring your software DNA.
+</I>&gt;<i>
+</I>&gt;<i> And while I'm a relative novice with R, I typically use statnet for
+</I>&gt;<i> network analysis and visualization and am familiar with basic commands.
+</I>&gt;<i>
+</I>&gt;<i> I have downloaded the rDNA package, etc.  I was successful in loading
+</I>&gt;<i> and creating a network with your sample.dna in R.
+</I>&gt;<i>
+</I>&gt;<i> I have coded a brief series of my own data in DNA and have been
+</I>&gt;<i> attempting to 'import/read' the file into R.
+</I>&gt;<i>
+</I>&gt;<i> My question is whether or not you can 'read' in a .dna file instead of
+</I>&gt;<i> downloading the file, as in your various examples.  I've tried read.dna
+</I>&gt;<i> ('file name.dna') having set the working directory, loaded the rDNA
+</I>&gt;<i> library, etc.
+</I>&gt;<i>
+</I>&gt;<i> Any help you could offer would be greatly appreciated.
+</I>&gt;<i>
+</I>&gt;<i> Best,
+</I>&gt;<i> Ashley
+</I>&gt;<i>
+</I>&gt;<i>
+</I>&gt;<i> --
+</I>&gt;<i> Ph.D. Candidate
+</I>&gt;<i> School of Anthropology
+</I>&gt;<i> The University of Arizona
+</I>&gt;<i> P.O. Box 210030
+</I>&gt;<i> Tucson, AZ 85721-0030 U.S.A
+</I>&gt;<i> <A HREF="http://www.philipleifeld.de/mailman/listinfo/dna-help">astinnet at email.arizona.edu</A> &lt;mailto:<A HREF="http://www.philipleifeld.de/mailman/listinfo/dna-help">astinnet at email.arizona.edu</A>&gt;
+</I>&gt;<i> <A HREF="https://sites.google.com/a/email.arizona.edu/a-ashley-stinnett/">https://sites.google.com/a/email.arizona.edu/a-ashley-stinnett/</A>
+</I>&gt;<i>
+</I></PRE>
+
+
+<!--endarticle-->
+    <HR>
+    <P><UL>
+        <!--threads-->
+	<LI>Previous message: <A HREF="000120.html">[DNA-help] rDNA, DNA file read inquiry
+</A></li>
+	<LI>Next message: <A HREF="000122.html">[DNA-help] (no subject)
+</A></li>
+         <LI> <B>Messages sorted by:</B> 
+              <a href="date.html#121">[ date ]</a>
+              <a href="thread.html#121">[ thread ]</a>
+              <a href="subject.html#121">[ subject ]</a>
+              <a href="author.html#121">[ author ]</a>
+         </LI>
+       </UL>
+
+<hr>
+<a href="http://www.philipleifeld.de/mailman/listinfo/dna-help">More information about the DNA-help
+mailing list</a><br>
+</body></html>
