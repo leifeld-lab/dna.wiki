@@ -1,16 +1,5 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<HTML>
-  <HEAD>
-     <title>The DNA-help Archives</title>
-     <META NAME="robots" CONTENT="noindex,follow">
-     <META http-equiv="Content-Type" content="text/html; charset=us-ascii">
-  </HEAD>
-  <BODY BGCOLOR="#ffffff">
-     <h1>The DNA-help Archives </h1>
-     <p>
-      You can get <a href="http://www.philipleifeld.de/mailman/listinfo/dna-help">more information about this list</a>.
-     </p>
-     
+### DNA-help archive 2009--2013
+
      	<table border=3>
           <tr><td>Archive</td>
           <td>View by:</td>
@@ -78,6 +67,3 @@
 
 
               </table>
-
-     </BODY>
-     </HTML>
