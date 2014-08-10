@@ -31,7 +31,8 @@ Finally, several kinds of _dynamic_ networks can be exported, where the developm
 
 ### Controlling DNA from R
 The Discourse Network Analyzer can be used within the statistical programming environment R. It is fairly easy to import networks directly from DNA into R as matrices. If you change some of your codes in your .dna file later on, you can just re-run your R script and don't have to work through all the network export options again. To use DNA with R, you can use the R package rDNA.
-Other features
+
+### Other features
 
 DNA is also able to export time series statistics of actors' statement frequencies per month or per year (see [screenshot 3](https://github.com/leifeld/dna/wiki/Screenshots#the-time-series-export-window)), and it has advanced search functions and keyword highlighting functions to facilitate the coding of statements in the text.
 
