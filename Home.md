@@ -8,5 +8,5 @@ These are the most important resources:
 * [User manual](https://github.com/leifeld/dna/wiki/User-Manual-for-the-Discourse-Network-Analyzer)
 * [Sample file](https://github.com/leifeld/dna/wiki/Sample-file)
 * [rDNA: Controlling the Discourse Network Analyzer from R](https://github.com/leifeld/dna/wiki/rDNA:-Controlling-Discourse-Network-Analyzer-from-R)
-* [Publications using DNA](https://github.com/leifeld/dna/wiki/Publications-using-DNA)
+* [Publications about DNA](https://github.com/leifeld/dna/wiki/Publications-about-DNA)
 * [Version history](https://github.com/leifeld/dna/wiki/Version-history)
