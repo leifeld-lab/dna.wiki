@@ -1,3 +1,7 @@
+__Leifeld, Philip__ (forthcoming 2016): Discourse Network Analysis: Policy Debates as Dynamic Networks. The Oxford Handbook of Political Networks, edited by Jennifer N. Victor, Mark N. Lubell, and Alexander H. Montgomery. Oxford: Oxford University Press.
+
+__Leifeld, Philip__ (2014): Polarization of Coalitions in an Agent-Based Model of Political Discourse. [Computational Social Networks 1(1): 7](http://dx.doi.org/10.1186/s40649-014-0007-y).
+
 __Leifeld, Philip__ (2013): Reconceptualizing Major Policy Change in the Advocacy Coalition Framework. A Discourse Network Analysis of German Pension Politics. [The Policy Studies Journal 41(1): 169-198](http://dx.doi.org/10.1111/psj.12007).
 
 Fisher, Dana R., __Philip Leifeld__ and Yoko Iwaki (2013): Mapping the Ideological Networks of American Climate Politics. [Climatic Change 116(3): 523-545](http://dx.doi.org/10.1007/s10584-012-0512-7).
