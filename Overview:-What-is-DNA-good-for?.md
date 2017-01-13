@@ -1,4 +1,4 @@
-![Discourse Network Analyzer](http://www.philipleifeld.de/cms/upload/Bilder/dna32text.png)
+![Discourse Network Analyzer](http://www.philipleifeld.de/cms/upload/Downloads/dnalogo.png)
 
 DNA is a Java-based software for qualitative category-based content analysis. It serves two purposes: coding statements of actors into categories, and converting these structured data into networks that are readable by UCINET, visone and other network-analytic software packages. The software can extract bipartite (affiliation) networks, co-occurrence networks of actors or concepts, and dynamic animations of these networks.
 
@@ -34,13 +34,13 @@ The Discourse Network Analyzer can be used within the statistical programming en
 
 ### Other features
 
-DNA is also able to export time series statistics of actors' statement frequencies per month or per year (see [screenshot 3](https://github.com/leifeld/dna/wiki/Screenshots#the-time-series-export-window)), and it has advanced search functions and keyword highlighting functions to facilitate the coding of statements in the text.
+DNA is also able to export time series statistics of actors' statement frequencies per month or per year, and it has advanced search functions and keyword highlighting functions to facilitate the coding of statements in the text.
 
 Moreover, DNA is based on UTF-8 Unicode character encoding and can thus be employed for text sources in any non-Western language.
 
-DNA is currently based on an XML file format, which means that the .dna data files can be opened in any text editor (in case you would like to re-use your data in another program later on).
+DNA is currently (in the stable 1.32 version) based on an XML file format, which means that the .dna data files can be opened in any text editor (in case you would like to re-use your data in another program later on).
 
 ### Is DNA free to use? How can I get started?
 DNA can be downloaded and used for free. The developer does not assume any liability, though.
 
-The application was developed, tested and heavily used in a dissertation research project on German pension politics. A copy of the dissertation can be requested by e-mail. The results are currently being published in academic journals mainly related to political science (see http://www.philipleifeld.de/publications/). To learn more about DNA, you may want to read the manual or my recent EJPR or PSJ articles.
+The application was developed, tested and heavily used in a dissertation research project on German pension politics. A copy of the dissertation can be requested by e-mail. The results are currently being published in academic journals mainly related to political science (see http://www.philipleifeld.de/publications/). To learn more about DNA, you may want to read the manual or my book on policy debates as dynamic networks.
