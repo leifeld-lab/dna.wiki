@@ -1,6 +1,6 @@
-__Leifeld, Philip__ (2016): [_Policy Debates as Dynamic Networks: German Pension Politics and Privatization Discourse_](http://press.uchicago.edu/ucp/books/book/distributed/P/bo24978289.html). Frankfurt am Main: Campus. Distributed internationally through the University of Chicago Press.
+__Leifeld, Philip__ (2017): [_Discourse Network Analysis: Policy Debates as Dynamic Networks_](http://dx.doi.org/10.1093/oxfordhb/9780190228217.013.25). The Oxford Handbook of Political Networks, edited by Jennifer N. Victor, Mark N. Lubell, and Alexander H. Montgomery. Chapter 25. Oxford University Press.
 
-__Leifeld, Philip__ (2016): [_Discourse Network Analysis: Policy Debates as Dynamic Networks_](http://dx.doi.org/10.1093/oxfordhb/9780190228217.013.25). The Oxford Handbook of Political Networks, edited by Jennifer N. Victor, Mark N. Lubell, and Alexander H. Montgomery. Chapter 25. Oxford University Press.
+__Leifeld, Philip__ (2016): [_Policy Debates as Dynamic Networks: German Pension Politics and Privatization Discourse_](http://press.uchicago.edu/ucp/books/book/distributed/P/bo24978289.html). Frankfurt am Main: Campus. Distributed internationally through the University of Chicago Press.
 
 __Leifeld, Philip__ (2014): [Polarization of Coalitions in an Agent-Based Model of Political Discourse](http://dx.doi.org/10.1186/s40649-014-0007-y). _Computational Social Networks_ 1(1): 7.
 
