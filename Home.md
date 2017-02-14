@@ -2,7 +2,7 @@ Welcome to the DNA wiki!
 
 These are the most important resources:
 
-* [Screenshots](Screenshots.md)
+* [Screenshots](https://github.com/leifeld/dna/wiki/Screenshots)
 * [Overview: what is DNA good for?](https://github.com/leifeld/dna/wiki/Overview:-What-is-DNA-good-for%3F)
 * [Download DNA and rDNA](https://github.com/leifeld/dna/releases)
 * [User manual](https://github.com/leifeld/dna/wiki/User-Manual-for-the-Discourse-Network-Analyzer)
