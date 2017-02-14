@@ -3,10 +3,10 @@ Welcome to the DNA wiki!
 These are the most important resources:
 
 * [Screenshots](Screenshots.md)
-* [Overview: what is DNA good for?](Overview:-What-is-DNA-good-for%3F.md)
+* [Overview: what is DNA good for?](https://github.com/leifeld/dna/wiki/Overview:-What-is-DNA-good-for%3F)
 * [Download DNA and rDNA](https://github.com/leifeld/dna/releases)
-* [User manual](User-Manual-for-the-Discourse-Network-Analyzer.md)
-* [Sample file](Sample-file.md)
-* [rDNA: Controlling the Discourse Network Analyzer from R](rDNA:-Controlling-Discourse-Network-Analyzer-from-R.md)
-* [Publications about DNA](Publications-about-DNA.md)
-* [Version history](Version-history.md)
+* [User manual](https://github.com/leifeld/dna/wiki/User-Manual-for-the-Discourse-Network-Analyzer)
+* [Sample file](https://github.com/leifeld/dna/wiki/Sample-file)
+* [rDNA: Controlling the Discourse Network Analyzer from R](https://github.com/leifeld/dna/wiki/rDNA:-Controlling-Discourse-Network-Analyzer-from-R)
+* [Publications about DNA](https://github.com/leifeld/dna/wiki/Publications-about-DNA)
+* [Version history](https://github.com/leifeld/dna/wiki/Version-history)
