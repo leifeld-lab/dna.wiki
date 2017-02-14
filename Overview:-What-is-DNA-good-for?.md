@@ -1,4 +1,4 @@
-![Discourse Network Analyzer](http://www.philipleifeld.de/cms/upload/Downloads/dnalogo.png)
+![Discourse Network Analyzer](images/dnalogo.png)
 
 DNA is a Java-based software for qualitative category-based content analysis. It serves two purposes: coding statements of actors into categories, and converting these structured data into networks that are readable by UCINET, visone and other network-analytic software packages. The software can extract bipartite (affiliation) networks, co-occurrence networks of actors or concepts, and dynamic animations of these networks.
 
