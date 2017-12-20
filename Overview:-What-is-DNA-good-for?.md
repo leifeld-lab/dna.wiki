@@ -43,4 +43,4 @@ DNA is currently (in the stable 1.32 version) based on an XML file format, which
 ### Is DNA free to use? How can I get started?
 DNA can be downloaded and used for free. The developer does not assume any liability, though.
 
-The application was developed, tested and heavily used in a dissertation research project on German pension politics. A copy of the dissertation can be requested by e-mail. The results are currently being published in academic journals mainly related to political science (see http://www.philipleifeld.de/publications/). To learn more about DNA, you may want to read the manual or my book on policy debates as dynamic networks.
+The application was developed, tested and heavily used in a dissertation research project on German pension politics. A copy of the dissertation can be requested by e-mail. The results are currently being published in academic journals mainly related to political science (see http://www.philipleifeld.com/publications). To learn more about DNA, you may want to read the manual or my book on policy debates as dynamic networks.
